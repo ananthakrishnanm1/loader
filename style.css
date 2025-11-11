@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=Michroma&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Michroma", sans-serif;
+  height: 100vh;
+}
+
+.container {
+  background-color: black;
+  color: #fff;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.loading-page {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: black;
+
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+  justify-content: center;
+  color: black;
+}
+
+#grad {
+  background-image: linear-gradient(to bottom, red, yellow);
+}
+
+#svg path {
+  stroke: white
+  fill: none;
+  stroke-width: 3;
+  stroke-dasharray: 1984;      
+  stroke-dashoffset: 1984;
+  animation: draw 6s ease infinite;  
+}
+
+@keyframes draw {
+  from{
+    stroke-dashoffset: 1984;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+
+.name-container {
+  height: 30px;
+  overflow: hidden;
+}
+
